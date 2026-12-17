@@ -1,0 +1,6 @@
+interface:
+  display_name: "AMV 剪辑风格库"
+  short_description: "从十一套风格选用拉镜、慢摆与摄像机文字，含由依第八版 Sway"
+  default_prompt: "用 $amv-style-library 根据素材和音乐选一套合适的剪辑风格，直接应用到我的视频。"
+policy:
+  allow_implicit_invocation: true
