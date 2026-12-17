@@ -4,6 +4,8 @@
 
 [风格索引](README.md#选风格)中的 01–10 按参考文件名标识。对应的 JPG 为剪辑分析用抽帧，保留原图中可见的署名与标记。现有资料不足以逐一核实原作者和首发链接。片名、歌曲名和角色名均不作作者署名使用。仓库未收录这十支完整参考视频。
 
+[文字 PV 12–22](references/typography.md) 按文件名标注片名和署名线索，未独立核实首发作者。仅收录分析、时间码与自行编写的运动方案，未收录该组视频、音轨或截图。
+
 ## 由依第八版 · Sway
 
 - 角色与动画参考来自《Angel Beats!》。项目记录中的官方预告来源包括[第 4 话](https://www.angelbeats.jp/story2/ep03.html)、[第 5 话](https://www.angelbeats.jp/story2/ep04.html)和[第 10 话](https://www.angelbeats.jp/story2/ep09.html)。部分镜头使用项目制作的插画与合成效果。

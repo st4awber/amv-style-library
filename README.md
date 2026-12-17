@@ -1,8 +1,8 @@
 # AMV Style Library
 
-[English](README.en.md) · [11 套风格笔记](references/styles.md) · [Sway 参数卡](references/sway-v8.md) · [26 秒静音样片](references/sway-v8.mp4)
+[English](README.en.md) · [01–11 运镜与混剪](references/styles.md) · [12–22 文字 PV](references/typography.md) · [Sway 参数卡](references/sway-v8.md) · [26 秒静音样片](references/sway-v8.mp4)
 
-给 Codex 用的人物混剪技能。把参考片里的运镜、转场、景深和歌词排版拆成可复用的剪辑方法。可以让 Codex 按素材选风格，也可以只借用一个动作，例如保留现有剪辑，只把快速抖动换成跨镜头慢摆。
+给 Codex 用的 22 套人物混剪与文字 PV 风格。把参考片里的运镜、转场、景深和歌词排版拆成可复用的剪辑方法。可以让 Codex 按素材选风格，也可以只借用一个动作，例如保留现有剪辑，只把快速抖动换成跨镜头慢摆。
 
 ![由依第八版 Sway 的 32 张关键帧，依次展示眼神转场、分层歌词、吉他重奏和胶片收尾](references/frames/11.jpg)
 
@@ -49,6 +49,30 @@ git clone https://github.com/st4awber/amv-style-library.git ~/.codex/skills/amv-
 |09|[Gojo Fashion](references/frames/9.jpg)|杂志封面、实体翻页|
 |10|[Poker Face](references/frames/10.jpg)|眼神切点、斜向拖影|
 |11|[由依第八版 · Sway](references/frames/11.jpg)|大幅慢摆、平滑拉镜、分层歌词侧退|
+
+## 文字 PV 与动态歌词
+
+|编号|参考片 · 文件标注|主手法|
+|---|---|---|
+|12|Connect The World|翻字接力、同心排字|
+|13|Clear · 4°|绕词转轴、拆字飞行|
+|14|バカみたいに · 冷眸|反白局部、虚实焦点|
+|15|もしも · Nanatsukaze|暖色过渡、词内点亮|
+|16|春嵐 · 释意|撞色换拍、边缘文字回环|
+|17|豆包大人做的纯文字PV · 夏日悠然Official|长音绕字、主次换焦|
+|18|猛毒 · 豹二郎|双色翻面、字内侵蚀|
+|19|神っぽいな · 冷眸|黑白竖列、轴心反相|
+|20|妄想感伤代偿联盟 · 至冬能源协会核心专家米提亚|斜向移镜、逐字归位|
+|21|像个笨蛋一样 · 三十|白底散字、跨字接力|
+|22|燭光雨 · YioNya|拼字复现、套色撕裂|
+
+> 用 $amv-style-library 做纯文字 MV。按人声拆词，用《Clear》的转轴接词和《妄想感伤代偿联盟》的斜向移动，长音停在主字上。不要人物、背景图或转场音效。
+
+[逐片时间码和制作方法](references/typography.md) · [导出逐字曲线的 Python 脚本](scripts/type_motion.py)
+
+```bash
+python scripts/type_motion.py --style 20 --count 3 --beat 0.441 --fps 60
+```
 
 ## Sway 的镜头怎么动
 

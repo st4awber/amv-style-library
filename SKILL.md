@@ -1,11 +1,13 @@
 ---
 name: amv-style-library
-description: 为 AMV、MMV、人物拉镜、卡点混剪、动态歌词、社交界面转场、杂志封面或光效片标选用 11 套剪辑风格。类似由依第八版（Sway / V8）的慢摆人物 AMV、强拉镜、运动模糊或侧移摄像机文字优先参考第 11 套。用户点名 MMV、logo工程、Candy Good Time、Ins Transition、Sweet Boy、Pink Venom、I love you so、10K HOURS、Gojo Fashion、Poker Face 或要求沿用收藏的剪辑风格时使用。仅在视频创作、拆解或修改场景触发，普通歌曲讨论、转码、字幕校对除外。
+description: 为 AMV、MMV、人物拉镜、卡点混剪、动态歌词、社交界面转场、杂志封面或光效片标选用 22 套剪辑风格。文字 PV、纯文字 MV、歌词动画、kinetic typography、逐字跟唱或点名 Connect The World、Clear、バカみたいに、もしも、春嵐、豆包大人做的纯文字PV、猛毒、神っぽいな、妄想感伤代偿联盟、像个笨蛋一样、燭光雨时匹配 12–22。类似由依第八版（Sway / V8）的慢摆人物 AMV、强拉镜、运动模糊或侧移摄像机文字优先参考第 11 套。用户点名 MMV、logo工程、Candy Good Time、Ins Transition、Sweet Boy、Pink Venom、I love you so、10K HOURS、Gojo Fashion、Poker Face 或要求沿用收藏的剪辑风格时使用。仅在视频创作、拆解或修改场景触发，普通歌曲讨论、转码、字幕校对除外。
 ---
 
 # AMV 剪辑风格库
 
 先看当前素材与用户指定的音乐。点名时优先匹配片名，限定“只学某一项”时只移植那项。未点名时按下面的主视觉选择一个主风格，必要时借一个辅助手法。可自行决定时直接执行，在进度里说清选择。避免把多种风格机械串联。
+
+**文字主导的短片**　先读 [文字 PV 细则与选片表](references/typography.md)。快歌斜向接词用 20，转轴用 13，数字用 12，长音用 17。只要纯文字时关闭场景，保留字形驱动的动画。按需调用 [逐字运动脚本](scripts/type_motion.py)。不要把 14 的冷眸版与 21 的三十版混作一条。
 
 **由依第八版的使用范围**  用户说“由依第八版”“Sway”“上次由依慢摆版”，或要同类人物 AMV（有力度的推拉配缓慢连续 Shake、侧移歌词），优先选 **11**。只点名其中一项就只迁移该项。数字 8 是《10K HOURS》的库内编号，“第八版”在由依语境指 **11**。单独指定 Poker Face、I love you so 等时仍按点名风格做。混合时让 10 提供眼神切点，7 提供文字景深，11 控制慢摆与侧移，用户的新要求优先。
 
@@ -22,6 +24,7 @@ description: 为 AMV、MMV、人物拉镜、卡点混剪、动态歌词、社交
 |时装大片、杂志、翻页、套框|9 Gojo Fashion|封面与实体书页|
 |紫黑、眼神、短促暗黑拉镜|10 Poker Face|眼位和方向性拖影|
 |人物慢摆、强拉镜、方向性拖影、歌词往旁边走|11 由依第八版 · Sway|跨镜头连续慢摆、切点加速、分层侧退|
+|纯文字、旋转接词、翻字、反白与碎字|[12–22 文字 PV](references/typography.md)|字形和阅读顺序|
 
 ## 执行
 

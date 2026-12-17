@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [Style notes](references/styles.md) · [Sway camera guide](references/sway-v8.md) · [Silent video](references/sway-v8.mp4)
 
-A Codex skill for editing AMVs and motion manga. Choose from 11 visual references, combine specific techniques, or export camera and lyric curves for your own renderer. The detailed style cards and skill instructions are in Simplified Chinese.
+A Codex skill for editing AMVs and motion manga. Choose from 22 visual references, combine specific techniques, or export camera and lyric curves for your own renderer. The detailed style cards and skill instructions are in Simplified Chinese.
 
 ![Sway contact sheet showing eye-match cuts, perspective lyrics and a guitar reprise](references/frames/11.jpg)
 
@@ -18,7 +18,7 @@ Restart Codex and open a project containing your footage. To update a Git instal
 
 > Use $amv-style-library to find three eye-match cuts in my footage. Use the slow continuous sway from Yui v8 and the lyric depth from I love you so. Keep the original soundtrack and skip transition sound effects.
 
-The [style index](README.md#选风格) links to each contact sheet. The skill provides editing guidance and numerical controls. Rendering a finished video requires your own footage and a compatible editing pipeline.
+The [style index](README.md#选风格) includes 11 contact sheets and [11 kinetic typography studies](references/typography.md) with timecodes and production notes. Run `python scripts/type_motion.py --style 20 --count 3 --beat 0.441 --fps 60` to export per-glyph motion as CSV. Reference clips 12–22 are not distributed. The skill provides editing guidance and numerical controls. Rendering a finished video requires your own footage and a compatible editing pipeline.
 
 ## Sample the Sway v8 curves
 
