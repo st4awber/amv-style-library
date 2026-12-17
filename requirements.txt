@@ -1,0 +1,4 @@
+# Optional dependencies for scripts/sample.py only
+numpy
+Pillow
+imageio-ffmpeg
